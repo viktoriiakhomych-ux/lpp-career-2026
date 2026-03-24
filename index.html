@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LPP | Фестиваль Кар'єри 2026</title>
+
+    <style>
+
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; color: #000; background: #fff; line-height: 1.6; scroll-behavior: smooth; }
+
+        
+
+        /* Навігація */
+
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 25px 50px; border-bottom: 1px solid #eee; position: sticky; top: 0; background: #fff; z-index: 1000; }
+
+        .logo { font-weight: 800; font-size: 28px; letter-spacing: 4px; text-transform: uppercase; color: #000; text-decoration: none; }
+
+        
+
+        .menu { display: flex; align-items: center; }
+
+        .menu-item { position: relative; margin-left: 35px; }
+
+        .menu-item > a { text-decoration: none; color: #000; font-size: 13px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; padding: 10px 0; }
+
+
+        /* Випадаюче меню (Dropdown) */
+
+        .dropdown-content {
+
+            display: none;
+
+            position: absolute;
+
+            top: 100%;
+
+            left: 0;
+
+            background-color: #fff;
+
+            min-width: 220px;
+
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+
+            border: 1px solid #eee;
+
+            padding: 10px 0;
+
+            z-index: 1001;
+
+        }
+
+        .dropdown-content a {
+
+            color: #000;
+
+            padding: 12px 20px;
+
+            text-decoration: none;
+
+            display: block;
+
+            font-size: 11px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1px;
+
+            transition: 0.2s;
+
+        }
+
+        .dropdown-content a:hover { background-color: #f8f8f8; color: #666; }
+
+        .menu-item:hover .dropdown-content { display: block; }
+
+
+        /* Головний банер */
+
+        .hero { position: relative; height: 80vh; background: #000; display: flex; align-items: center; justify-content: center; overflow: hidden; color: #fff; }
+
+        .hero img { width: 100%; height: 100%; object-fit: cover; position: absolute; opacity: 0.6; }
+
+        .hero-text { position: relative; text-align: center; }
+
+        .hero-text h1 { font-size: 4rem; margin: 0; text-transform: uppercase; font-weight: 800; letter-spacing: -1px; }
+
+
+        /* Секції */
+
+        .container { padding: 80px 50px; border-bottom: 1px solid #f4f4f4; }
+
+        .section-title { font-size: 30px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 30px; font-weight: 800; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+        .card { height: 400px; background: #eee; overflow: hidden; position: relative; }
+
+        .card img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+
+        .card:hover img { transform: scale(1.05); }
+
+        .card-label { position: absolute; bottom: 20px; left: 20px; background: #fff; padding: 10px 15px; font-weight: bold; text-transform: uppercase; font-size: 12px; }
+
+
+        footer { padding: 40px 50px; background: #000; color: #fff; display: flex; justify-content: space-between; font-size: 11px; text-transform: uppercase; }
+
+
+        @media (max-width: 768px) {
+
+            nav { padding: 20px; }
+
+            .menu { display: none; }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <nav>
+
+        <a href="#" class="logo">LPP</a>
+
+        <div class="menu">
+
+            <!-- Випадаюче меню Про нас -->
+
+            <div class="menu-item">
+
+                <a href="#about">Про нас ▾</a>
+
+                <div class="dropdown-content">
+
+                    <a href="#history">Історія</a>
+
+                    <a href="#values">Цінності</a>
+
+                    <a href="#brands">Бренди</a>
+
+                    <a href="#geography">Географія в Україні</a>
+
+                </div>
+
+            </div>
+
+            <div class="menu-item"><a href="#activities">Активності</a></div>
+
+            <div class="menu-item"><a href="#contact">Контакти</a></div>
+
+        </div>
+
+    </nav>
+
+
+    <div class="hero">
+
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1920&q=80" alt="LPP Office">
+
+        <div class="hero-text">
+
+            <h1>МИ НА ФЕСТИВАЛІ КАР'ЄРИ 2026</h1>
+
+        </div>
+
+    </div>
+
+
+    <div class="container" id="history">
+
+        <div class="section-title">Історія</div>
+
+        <p>Заснована в 1991 році в Гданську, компанія LPP пройшла шлях від невеликого місцевого бізнесу до міжнародного лідера моди. Сьогодні ми працюємо на понад 40 ринках світу.</p>
+
+    </div>
+
+
+    <div class="container" id="values" style="background: #fafafa;">
+
+        <div class="section-title">Цінності</div>
+
+        <p>Ми цінуємо амбіції, креативність та відповідальність. Наша мета — створювати моду, доступну для кожного, дбаючи про довкілля та людей.</p>
+
+    </div>
+
+
+    <div class="container" id="brands">
+
+        <div class="section-title">Бренди</div>
+
+        <div class="grid">
+
+            <div class="card"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=500&q=80"><div class="card-label">Reserved</div></div>
+
+            <div class="card"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=500&q=80"><div class="card-label">Sinsay</div></div>
+
+            <div class="card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80"><div class="card-label">Cropp / House</div></div>
+
+        </div>
+
+    </div>
+
+
+    <div class="container" id="geography" style="background: #fafafa;">
+
+        <div class="section-title">Географія в Україні</div>
+
+        <p>LPP Україна — це потужна мережа магазинів по всій країні. Наші офіси та логістичні центри забезпечують роботу понад 150 торгових точок у найбільших містах України.</p>
+
+    </div>
+
+
+    <div class="container" id="activities">
+
+        <div class="section-title">Активності</div>
+
+        <p>Завітайте на наш стенд для участі в HR-сесіях, майстер-класах зі стилю та отриманні кар'єрних порад від найкращих експертів галузі.</p>
+
+    </div>
+
+
+    <footer id="contact">
+
+        <div>© 2026 LPP Careers Ukraine</div>
+
+        <div>Instagram / LinkedIn / lpp.com</div>
+
+    </footer>
+
+
+</body>
+
+</html>
